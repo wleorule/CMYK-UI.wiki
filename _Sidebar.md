@@ -1,3 +1,3 @@
-# [Home](https://github.com/wleorule/CMYK-UI/wiki)
+## [Home](https://github.com/wleorule/CMYK-UI/wiki)
 
-## Getting Started
+### Getting Started
