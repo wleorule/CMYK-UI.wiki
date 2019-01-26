@@ -1,1 +1,3 @@
-test
+In order for the user to use the CMYK-UI frameworks components, it is necessary to make a simple installation. After creating a project (the latest version of API 26 Android 8.0 Oreo), it is necessary to implement the CMYK-UI library. In the project you need to add the Java classes you will use. Place the required classes in the app / libs folder.
+
+All that remains is to call the class from the framework to allow the components to run.
