@@ -2,6 +2,7 @@ This component is designed to replace the standard button from Android Studio.
 
 
 ![Button](https://media.giphy.com/media/ulVbrPymlsZtSggyeJ/giphy.gif)
+![Button](https://media.giphy.com/media/YW1xuDelTJxoOKGx6o/giphy.gif)
 ![Buttoncomponent gif](https://media.giphy.com/media/7zSvX9etb5BWAMszwJ/giphy.gif)
 
 
