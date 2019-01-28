@@ -10,7 +10,7 @@
 ![Drag & Drop of the component](https://i.imgur.com/XzxNXyy.png)
 
 
-## Tutorial gifovi
+## Tutorial gifs
 ![Izrada Layouta](https://media.giphy.com/media/clbIjaordWzzhexFVR/giphy.gif)
 
 ![Drag & Drop komponente](https://media.giphy.com/media/yvLg2xg0kNhlmo95GG/giphy.gif)
