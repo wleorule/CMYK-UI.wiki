@@ -1,3 +1,10 @@
+[![Download](https://api.bintray.com/packages/cmykui/maven/cmykui/images/download.svg?version=0.3.8)](https://bintray.com/cmykui/maven/cmykui/0.3.8/link) [![Open Source Love](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)](https://github.com/ellerbrock/open-source-badges/) [![MIT Licence](https://badges.frapsoft.com/os/mit/mit.svg?v=103)](https://opensource.org/licenses/mit-license.php) [![Gitter chat](https://badges.gitter.im/gitterHQ/gitter.png)](https://gitter.im/cmykui/community)
+
+![Logo](https://i.imgur.com/zVq1DF4.png)
+ ### CMYK UI Framework
+Small android framework made by group of students for uni project. Framework enables you to use several new components in your android project. Our motivation besides grade, was to make good looking components that would enable you to create super apps that have super UX and are easy to use but have a lot of non standard options. Every component can be upgraded and you can add a lot more functionality to whole project.
+
+
 CMYK-UI ia a small framework for android created as a student project for the class 
 "Analysis and development of programs" at Faculty of Organization and Informatics.
 
