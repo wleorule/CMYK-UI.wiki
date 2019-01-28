@@ -1,4 +1,4 @@
-This component is designed to show the user a bar chart with the desired values and labels.
+This component is designed to show the user a line chart with the desired values and labels.
 
 ![Line Chart](https://i.imgur.com/UMdp19K.png)
 
@@ -8,4 +8,3 @@ The user can choose the following:
 * Line color
 * Font color
 * Font size
-* Bar color (if not chosen, it will be randomly generated)
