@@ -11,9 +11,8 @@
 * [Float Label (doraditi)](https://github.com/wleorule/CMYK-UI/wiki/FloatLabel)
 * [Loading (doraditi)](https://github.com/wleorule/CMYK-UI/wiki/Loading)
 * [Bar Chart (doraditi)](https://github.com/wleorule/CMYK-UI/wiki/Barchart)
-* [Pie Chart (doraditi)](https://github.com/wleorule/CMYK-UI/wiki/LineChart)
 * [Line Chart (doraditi)](https://github.com/wleorule/CMYK-UI/wiki/PieChart)
-
+* [Pie Chart (doraditi)](https://github.com/wleorule/CMYK-UI/wiki/LineChart)
 
 **[Documentation (dodati link)](www.link.insert)**
 
