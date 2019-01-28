@@ -4,4 +4,3 @@ Image layout is designed to show the user an item that has an image and below im
 
 ** insert gif ** 
 
-## Options 
