@@ -2,7 +2,7 @@
 
 ## Getting Started
 
-* [Setup (doraditi)](https://github.com/wleorule/CMYK-UI/wiki/Setup)
+* [Setup](https://github.com/wleorule/CMYK-UI/wiki/Setup)
 * [Using example](https://github.com/wleorule/CMYK-UI/wiki/Using-example)
 
 ## Components
