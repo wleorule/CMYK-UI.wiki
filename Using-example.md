@@ -10,7 +10,7 @@ Choosing the CMYK-UI component
 
 Drag & Drop of the component
 
-![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
+![Alt Text](https://media.giphy.com/media/clbIjaordWzzhexFVR/giphy.gif)
 
       
       
