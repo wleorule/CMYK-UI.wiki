@@ -19,3 +19,13 @@ As an add-on to the development of android applications we actually have only on
 ## Work environment
 
 The framework will run in a Java / XML development environment on any Android OS operating system. The specific framework will be used as a set of new View elements (eg graphs on canvas) or redesigned old ones (eg buttons).
+
+***
+### For developers and contributors
+First of all we want to thank you for the interest in developing CMKY UI. Since this is open source project feel free to fork, clone etc. and if you resolve some issue or create new component feel free to make new pull request we will gladly merge it and give you right credits for it! You can also join development room on [gitter](https://gitter.im/cmykui/Developers). 
+
+### Made with ❤ by:
+- Matija Cmrk ([github](https://github.com/matcmrk), matija.cmrk@gmail.com)
+- Jerko Mitrić ([github](https://github.com/jera22), jerkomitric@gmail.com)
+- Niko Pelicarić ([github](https://github.com/Niko135), nikokaptol@gmail.com])
+- Leo Siniša Radošić ([github](https://github.com/wleorule), leo.radosic@gmail.com)
