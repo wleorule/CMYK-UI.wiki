@@ -19,7 +19,7 @@
 * [Pie Chart (doraditi)](https://github.com/wleorule/CMYK-UI/wiki/LineChart)
 
 ### Layouts
-* [Image Layout](https://github.com/wleorule/CMYK-UI/wiki/ImageLayout)
+* [Image Layout](https://github.com/wleorule/CMYK-UI/wiki/Image-Layout)
 * [Inbox Layout](https://github.com/wleorule/CMYK-UI/wiki/InboxLayout)
 ***
 
