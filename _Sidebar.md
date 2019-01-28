@@ -11,7 +11,7 @@
 * [FAB (doraditi)](https://github.com/wleorule/CMYK-UI/wiki/FAB)
 * [FAM (doraditi)](https://github.com/wleorule/CMYK-UI/wiki/FAM)
 * [Float Label Text Edit (doraditi)](https://github.com/wleorule/CMYK-UI/wiki/Float-Label-Text-Edit)
-* [Loading (doraditi)](https://github.com/wleorule/CMYK-UI/wiki/Loading)
+* [Loading (doraditi)](https://github.com/wleorule/CMYK-UI/wiki/Loading-Component)
 
 ### Graphs
 * [Bar Chart](https://github.com/wleorule/CMYK-UI/wiki/Bar-Chart)
