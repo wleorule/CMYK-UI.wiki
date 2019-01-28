@@ -1,1 +1,1 @@
-Leo je najbolji!
+All rights reserved by CMYK-UI
