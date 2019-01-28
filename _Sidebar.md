@@ -9,7 +9,7 @@
 ### Basic components
 * [Button (doraditi)](https://github.com/wleorule/CMYK-UI/wiki/Button-Component)
 * [FABToolbar (doraditi)](https://github.com/wleorule/CMYK-UI/wiki/FABToolbar)
-* [FAM (doraditi)](https://github.com/wleorule/CMYK-UI/wiki/FAM)
+* [FAB (doraditi)](https://github.com/wleorule/CMYK-UI/wiki/FAB)
 * [Float Label Text Edit (doraditi)](https://github.com/wleorule/CMYK-UI/wiki/Float-Label-Text-Edit-Component)
 * [Loading (doraditi)](https://github.com/wleorule/CMYK-UI/wiki/Loading-Component)
 
