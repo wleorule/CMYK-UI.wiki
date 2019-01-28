@@ -8,4 +8,3 @@ The user can choose the following:
 * Setting the error text for the button
 * Setting the success text for the button
 * Setting loading animation or text loading on click
-* Bar color (if not
