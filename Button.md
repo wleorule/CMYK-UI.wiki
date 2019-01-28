@@ -1,6 +1,7 @@
 This component is designed to replace the standard button from Android Studio.
 
-Ovdje neka slika ili gif
+
+![Buttoncomponent gif](https://media.giphy.com/media/YW1xuDelTJxoOKGx6o/giphy.gif)
 
 ## Options
 The user can choose the following:
