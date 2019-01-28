@@ -10,7 +10,11 @@ Choosing the CMYK-UI component
 
 Drag & Drop of the component
 
-![Alt Text](https://media.giphy.com/media/clbIjaordWzzhexFVR/giphy.gif)
+![Izrada Layouta](https://media.giphy.com/media/clbIjaordWzzhexFVR/giphy.gif)
+
+![Drag & Drop komponente](https://media.giphy.com/media/yvLg2xg0kNhlmo95GG/giphy.gif)
+
+
 
       
       
