@@ -4,7 +4,6 @@ With it we can: set the static text of the button, have the button show loading 
 
 
 ![Button](https://media.giphy.com/media/lYibSocYE1ItcFs7gR/giphy.gif)
-
 ![Buttoncomponent gif](https://media.giphy.com/media/7zSvX9etb5BWAMszwJ/giphy.gif)
 
 
