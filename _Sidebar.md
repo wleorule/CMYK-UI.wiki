@@ -20,7 +20,7 @@
 
 ### Layouts
 * [Image Layout](https://github.com/wleorule/CMYK-UI/wiki/ImageLayout)
-
+* [Inbox Layout](https://github.com/wleorule/CMYK-UI/wiki/InboxLayout)
 ***
 
 **[Documentation (dodati link)](www.link.insert)**
