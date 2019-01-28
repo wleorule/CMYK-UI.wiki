@@ -1,4 +1,5 @@
 This component is designed to replace the standard button from Android Studio.
+With it we can: set the static text of the button, have the button show loading animations and display success or error messages.
 
 
 ![Button](https://media.giphy.com/media/ulVbrPymlsZtSggyeJ/giphy.gif)
