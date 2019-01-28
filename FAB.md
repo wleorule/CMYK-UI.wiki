@@ -4,7 +4,7 @@ The FABComponent is a custom made Floating action button. The user can decide ho
 
 The user can manipulate the FAB in many ways, for instance:
 * change the color of the button
-* input as many buttons as he wants
+* decide how many buttons to use
 * change the icon on each of the buttons
 * set the animation reveal direction of the buttons - up or down
 * set the size of the buttons
