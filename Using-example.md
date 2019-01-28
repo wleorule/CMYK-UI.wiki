@@ -9,4 +9,6 @@ Choosing the CMYK-UI component
 ![Drag & Drop of the component](https://i.imgur.com/XzxNXyy.png)
 
 Drag & Drop of the component
-![gif 1](https://gph.is/2CNjj9e)
+
+
+![](prvi gif.gif)
