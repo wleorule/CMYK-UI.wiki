@@ -17,6 +17,6 @@
 
 **[Documentation (dodati link)](www.link.insert)**
 
-[License (doraditi)](https://github.com/wleorule/CMYK-UI/wiki/Licence)
+[License](https://github.com/wleorule/CMYK-UI/wiki/Licence)
 
 
