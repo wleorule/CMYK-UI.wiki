@@ -5,7 +5,6 @@ This component is designed to show the user a line chart with the desired values
 ## Options
 The user can choose the following:
 * Background color
-* Line color
 * Font color
 * Font size
 * Pie slice color (if not chosen, it will be randomly generated)
