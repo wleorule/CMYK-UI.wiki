@@ -11,4 +11,4 @@ Choosing the CMYK-UI component
 Drag & Drop of the component
 
 
-![](prvi gif.gif)
+![](prvi-gif.gif)
