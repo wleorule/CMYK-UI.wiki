@@ -1,1 +1,1 @@
-![Float Label GIF](https://media.giphy.com/media/9Y01v0Qn5nQDw1AQ6f/giphy.gif)
+![Loading GIF](https://media.giphy.com/media/9Y01v0Qn5nQDw1AQ6f/giphy.gif)
