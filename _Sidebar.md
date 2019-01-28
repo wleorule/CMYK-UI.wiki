@@ -14,9 +14,9 @@
 * [Loading (doraditi)](https://github.com/wleorule/CMYK-UI/wiki/Loading)
 
 ### Graphs
-* [Bar Chart (doraditi)](https://github.com/wleorule/CMYK-UI/wiki/Bar-Chart)
-* [Line Chart (doraditi)](https://github.com/wleorule/CMYK-UI/wiki/Pie-Chart)
-* [Pie Chart (doraditi)](https://github.com/wleorule/CMYK-UI/wiki/Line-Chart)
+* [Bar Chart](https://github.com/wleorule/CMYK-UI/wiki/Bar-Chart)
+* [Line Chart](https://github.com/wleorule/CMYK-UI/wiki/Pie-Chart)
+* [Pie Chart](https://github.com/wleorule/CMYK-UI/wiki/Line-Chart)
 
 ### Layouts
 * [Image Layout](https://github.com/wleorule/CMYK-UI/wiki/Image-Layout)
