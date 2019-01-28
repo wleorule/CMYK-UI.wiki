@@ -1,5 +1,5 @@
 CMYK-UI ia a small framework for android created as a student project for the class 
-"Analysis and development of programs".
+"Analysis and development of programs" at Faculty of Organization and Informatics.
 
 ## Motivation
 
