@@ -1,12 +1,9 @@
-1. Image
-
+![Selection on the palette](https://imgur.com/RMm5nS7)
 Selection on the palette
 
-2. Image
-
+![Choosing the CMYK-UI component](https://imgur.com/m5TweiY)
 Choosing the CMYK-UI component
 
-3. Image
-
+![Drag & Drop of the component](https://imgur.com/XzxNXyy)
 Drag & Drop of the component
 
