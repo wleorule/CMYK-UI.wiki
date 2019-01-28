@@ -1,4 +1,4 @@
-The FABToolbar is a custom made toolbar.
+The FABToolbar is a custom made toolbar that can easily be integrated.
 
 ![FAB Gif](https://media.giphy.com/media/1dPJedCtK4vJ8wU2E2/giphy.gif)
 
