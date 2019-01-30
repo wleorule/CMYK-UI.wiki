@@ -2,6 +2,7 @@ The FABComponent is a custom made Floating action button. The user can decide ho
 
 ![FAB Gif](https://media.giphy.com/media/2Uy0d46vh11QLTjo0C/giphy.gif)
 
+## Options
 The user can manipulate the FAB in many ways, for instance:
 * change the color of the button
 * decide how many buttons to use
