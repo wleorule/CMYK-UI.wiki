@@ -1,0 +1,1 @@
+Inbox layout is designed to show the user an item that has an image to left a title and image or badge to the right. Clicking on this item should provide a custom action like transfer to new fragment or alert box etc... Also all items in the layout have option to be filtered.
