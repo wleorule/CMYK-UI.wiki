@@ -23,8 +23,6 @@
 * [Inbox Layout](https://github.com/wleorule/CMYK-UI/wiki/Inbox-Layout)
 ***
 
-**[Documentation (dodati link)](www.link.insert)**
-
 [License](https://github.com/wleorule/CMYK-UI/wiki/Licence)
 
 
